@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoopingTask</title>
+</head>
+<body>
+<script>
+    //for loop
+    console.log("forloop")
+    for(let i=1;i<=10;i++){
+        console.log("Numbers:",i)
+    }
+    //while loop
+    console.log("while loop")
+    let a=1;
+    while(a<=5){
+        console.log(a)
+        a++;
+    }
+    //do-while loop
+    console.log("do-while loop")
+    let x=1;
+    do{
+        console.log(x)
+        x++;
+    }while(x < 4)
+    //continue & break
+
+    console.log("Skip & Break")
+    let z = 1; 
+    do { 
+        if (z===5) { 
+            z++; 
+        continue;  
+        } 
+        if (z===8) { 
+            break; 
+        } 
+    console.log(z); 
+    z++; 
+    } while (z <= 10);
+</script>
+</body>
+</html>
